@@ -1,0 +1,2 @@
+rootProject.name = "HK6350RRemote"
+include ':app'
